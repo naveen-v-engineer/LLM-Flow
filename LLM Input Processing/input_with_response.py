@@ -53,7 +53,6 @@ with torch.inference_mode():
     outputs = model.generate(
         **inputs,
         max_new_tokens=100,
-        do_sample=False
     )
 
 print("\nOutput Token IDs:")
